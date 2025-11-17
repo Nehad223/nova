@@ -21,8 +21,7 @@
     "next-cloudinary": "^6.17.4",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "react-toastify": "^11.0.5",
-    "@netlify/next-runtime": "^1.4.0"
+    "react-toastify": "^11.0.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
